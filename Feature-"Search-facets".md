@@ -1,0 +1,1 @@
+Search facets can call special search results.
