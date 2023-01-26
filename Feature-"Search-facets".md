@@ -1,1 +1,1 @@
-Search facets can call special search results.
+A search facet name can be mapped to specific **searchResultClassName** in `resources/ext.dataspectsSearch/profiles.json`.
